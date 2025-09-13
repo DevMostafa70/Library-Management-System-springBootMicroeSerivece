@@ -1,0 +1,1 @@
+package com.userservice.userservice.models; public enum Role { ADMIN, LIBRARIAN, MEMBER }
